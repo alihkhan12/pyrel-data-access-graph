@@ -1,0 +1,5 @@
+role_id,role_name,pii_cleared
+R_VIEWER,Viewer,false
+R_ANALYST,Analyst,false
+R_PII_ANALYST,PII Analyst,true
+R_ADMIN,Admin,true

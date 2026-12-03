@@ -1,0 +1,13 @@
+connections:
+  local:
+    type: duckdb
+    path: ":memory:"
+default_connection: local
+
+compiler:
+  optimization: aggressive
+
+deployment:
+  public_schema: MAIN.PUBLIC
+  identity:
+    internal_schema: MAIN.META

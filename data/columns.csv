@@ -1,0 +1,6 @@
+column_id,column_name,table_id,is_pii
+C_CUST_EMAIL,email,T_CUSTOMERS,true
+C_CUST_PHONE,phone,T_CUSTOMERS,true
+C_CUST_SIGNUP,signup_date,T_CUSTOMERS,false
+C_ORD_ID,order_id,T_ORDERS,false
+C_ORD_TOTAL,total,T_ORDERS,false

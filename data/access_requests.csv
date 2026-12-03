@@ -1,0 +1,7 @@
+request_id,person_id,column_id,status,requested_at
+AR1,P_ALICE,C_CUST_EMAIL,pending,2026-11-02
+AR2,P_BOB,C_CUST_EMAIL,pending,2026-11-03
+AR3,P_CAROL,C_CUST_PHONE,pending,2026-11-04
+AR4,P_BOB,C_ORD_TOTAL,pending,2026-11-05
+AR5,P_DAVE,C_CUST_PHONE,approved,2026-10-20
+AR6,P_CAROL,C_CUST_EMAIL,denied,2026-10-15

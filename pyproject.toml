@@ -1,0 +1,9 @@
+[project]
+name = "pyrel-data-access-graph"
+version = "0.1.0"
+description = "A small PyRel semantic model of people, roles, PII columns, and data-access requests."
+requires-python = ">=3.11"
+dependencies = [
+    "relationalai==2.4.0",
+    "pandas",
+]

@@ -1,0 +1,25 @@
+# Example raiconfig.yaml for deploying this model to a real Snowflake
+# account with the RelationalAI Native App installed (see README.md).
+# Not used by this repo's own local run -- see raiconfig.yaml for that.
+# Copy this to raiconfig.yaml and fill in your own account to deploy there.
+
+connections:
+  sf:
+    type: snowflake
+    authenticator: username_password
+    account: your_account_identifier
+    warehouse: your_warehouse
+    user: your_user
+    password: your_password
+    role: RAI_DEVELOPER
+default_connection: sf
+
+deployment:
+  public_schema: YOUR_DATABASE.YOUR_SCHEMA
+  identity:
+    internal_schema: YOUR_DATABASE.YOUR_SCHEMA_META
+  schedules:
+    on_deploy:
+      interval_s: 0
+      run_on_deploy: true
+  schedule: on_deploy
